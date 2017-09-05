@@ -1,4 +1,4 @@
 In order to collect the files in one directory Nipype's DataSink have been utilized.
 Though, its straightforward implementation may prove more cumbersome than necessary. Therefore we have used substitutions for certain types of strings to make them easier to handle and interpret.
 
-When working with multiple unconnected workflows it can pose a challenge. For instance if the substitutions from the first workflow is changed then the inputs/path-names of the second part of the workflow will most likely be incorrect. Therefore, take uttermost caution to change the substitution names once a decent naming convention has been established.
+When working with multiple unconnected workflows it can pose a challenge. For instance if the substitutions from the first workflow is changed then the inputs/path-names of the second part of the workflow will most likely be incorrect. Therefore, be cautious to change the substitution names once a decent naming convention has been established; as the code inherently have.
